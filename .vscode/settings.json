@@ -1,0 +1,7 @@
+{
+    "objectscript.conn": {
+        "server": "iris-demo",
+        "ns": "DEMONSTRACAO",
+        "active": true
+    }
+}
